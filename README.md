@@ -22,5 +22,11 @@ These vectors are then used to train a Machine Learning model.
 - Scikit-learn
 
 ---
+▶️ How to Run
 
+1. Install libraries:
+pip install pandas scikit-learn
+
+2. Run the program:
+python main.py
 
